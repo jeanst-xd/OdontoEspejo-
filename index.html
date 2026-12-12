@@ -351,7 +351,7 @@ body::before{content:'';position:fixed;inset:-24px;z-index:-1;pointer-events:non
 <div class="modal" id="modal"><div class="dialog"><div id="modalBody"></div></div></div><div class="toast" id="toast"></div>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fmt=n=>'S/ '+Number(n||0).toFixed(2),keyDate=d=>d.toISOString().slice(0,10),mins=m=>{let h=Math.floor(m/60),x=m%60,a=h>=12?'p. m.':'a. m.';return `${h%12||12}:${String(x).padStart(2,'0')} ${a}`},today=()=>keyDate(new Date());
+const fmt=n=>'S/ '+Number(n||0).toFixed(2),keyDate=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,mins=m=>{let h=Math.floor(m/60),x=m%60,a=h>=12?'p. m.':'a. m.';return `${h%12||12}:${String(x).padStart(2,'0')} ${a}`},today=()=>keyDate(new Date());
 const KEYS={patients:'odonto_patients',clinical:'odonto_clinical',payments:'odonto_payments',budgets:'odonto_budgets',inventory:'odonto_inventory',staff:'odonto_staff',settings:'odonto_settings',localAppts:'odonto_local_appts'};
 const AUTH_KEY='odonto_local_auth_v1',REQUEST_KEY='odonto_access_requests',EXTRA_USERS_KEY='odonto_extra_users';
 const BASE_USERS=[
