@@ -112,6 +112,10 @@ body::before {
   background: transparent !important;
   border: none !important;
 }
+.app .orbit-home .orbit-nav::before {
+  border: 2px solid rgba(201, 158, 50, 0.75) !important;
+  box-shadow: 0 0 0 24px rgba(201, 158, 50, 0.08), 0 0 28px rgba(201, 158, 50, 0.22) !important;
+}
 .orbit-nav button {
   background: #fffdfb !important;
   border: 1.5px solid var(--xmas-gold) !important;
