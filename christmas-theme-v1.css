@@ -279,21 +279,44 @@ button.primary:hover {
 }
 /* Ajustes responsivos para celular y tablet */
 @media (max-width: 900px) {
-  .app .orbit-home {
-    height: auto !important;
-    padding: 330px 12px 18px !important;
+  .app:has(.orbit-home) {
+    padding: 6px !important;
   }
-  .app .orbit-home .orbit-brand {
-    top: 160px !important;
+  .app:has(.orbit-home) .orbit-home {
+    height: auto !important;
+    min-height: calc(100dvh - 70px) !important;
+    padding: 325px 10px 18px !important;
+  }
+  .app:has(.orbit-home) .orbit-nav {
+    top: 162px !important;
+  }
+  .app:has(.orbit-home) .orbit-brand {
+    top: 162px !important;
     left: 50% !important;
-    width: 125px !important;
-    height: 125px !important;
+    width: 120px !important;
+    height: 120px !important;
+  }
+  .app:has(.orbit-home) .orbit-stage {
+    position: static !important;
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 14px !important;
+    gap: 14px !important;
+  }
+  .app:has(.orbit-home) .orbit-support,
+  .app:has(.orbit-home) .orbit-calendar {
+    position: static !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: none !important;
   }
   .app .orbit-home .orbit-stats div {
     padding: 10px 36px 10px 12px !important;
   }
   .main:not(.dashboard-mode) {
-    padding: 12px !important;
+    padding: 10px !important;
     overflow-x: hidden;
   }
   .agenda-wrap {
