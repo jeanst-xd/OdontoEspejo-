@@ -60,51 +60,91 @@ body::before {
   box-shadow: 0 18px 45px rgba(20, 10, 10, 0.28) !important;
 }
 
-/* Botón Spiegel rojo navideño con nieve arriba */
+/* Botón Spiegel rojo navideño con nieve en la esquina superior derecha */
 .orbit-assist {
   background: linear-gradient(135deg, #b51f29, #88141c) !important;
   border: 1.5px solid var(--xmas-gold) !important;
   box-shadow: 0 10px 24px rgba(136, 20, 28, 0.35) !important;
   position: relative;
   overflow: visible !important;
+  padding: 16px 14px !important;
+  border-radius: 14px !important;
+}
+.orbit-assist strong {
+  font-size: 22px !important;
 }
 .orbit-assist::before {
   content: '';
   position: absolute;
-  top: -5px;
-  left: 8px;
+  top: -7px;
   right: 8px;
-  height: 11px;
-  background: #ffffff;
-  border-radius: 10px 10px 6px 6px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  width: 96px;
+  height: 22px;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 28'><path d='M4 12 C18 2, 38 6, 56 4 C78 2, 98 0, 114 10 C118 14, 116 22, 110 20 C102 18, 98 12, 86 14 C72 16, 66 20, 52 16 C38 12, 22 16, 10 14 Z' fill='%23ffffff' stroke='%23d9e3ee' stroke-width='1.5'/></svg>") center/contain no-repeat;
   pointer-events: none;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.15));
 }
 
-/* Estadísticas de hoy */
-.orbit-stats div {
-  background: #ffffff !important;
-  border: 1px solid rgba(201, 158, 50, 0.55) !important;
-  box-shadow: 0 6px 16px rgba(120, 80, 20, 0.08);
-  position: relative;
+/* Estadísticas de hoy apiladas verticalmente con franja dorada y nieve */
+.app .orbit-home .orbit-stats {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  margin-top: 12px !important;
 }
-.orbit-stats div::before {
+.app .orbit-home .orbit-stats div {
+  background: #ffffff !important;
+  border: 1px solid rgba(201, 158, 50, 0.45) !important;
+  border-top: 4px solid #c99e32 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 6px 16px rgba(80, 55, 20, 0.1) !important;
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 12px !important;
+  padding: 10px 38px 10px 14px !important;
+  text-align: left !important;
+}
+.app .orbit-home .orbit-stats div::before {
   content: '';
   position: absolute;
-  top: -3px;
-  left: 10%;
-  right: 10%;
-  height: 6px;
-  background: #ffffff;
-  border-radius: 6px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  top: -8px;
+  left: 6px;
+  right: 6px;
+  height: 14px;
+  background: radial-gradient(ellipse at 22% 55%, #ffffff 62%, transparent 65%), radial-gradient(ellipse at 78% 55%, #ffffff 62%, transparent 65%);
+  pointer-events: none;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.08));
 }
-.orbit-stats b {
-  color: var(--xmas-red) !important;
+.app .orbit-home .orbit-stats div::after {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid #c99e32;
+  color: #c99e32;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  font-weight: 700;
 }
-.orbit-stats small {
-  color: var(--xmas-green-dark) !important;
-  font-weight: 600;
+.app .orbit-home .orbit-stats div:nth-child(1)::after { content: '🦷'; border: none; font-size: 16px; }
+.app .orbit-home .orbit-stats div:nth-child(2)::after { content: '✓'; }
+.app .orbit-home .orbit-stats div:nth-child(3)::after { content: '◷'; }
+.app .orbit-home .orbit-stats b {
+  color: #133b25 !important;
+  font-size: 26px !important;
+  line-height: 1 !important;
+  margin: 0 !important;
+}
+.app .orbit-home .orbit-stats small {
+  color: #3a3a3a !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
 }
 
 /* Órbita central y botones (fondo transparente para no tapar el logo del centro) */
