@@ -112,7 +112,8 @@ body::before {
 
 /* Órbita central y botones */
 .orbit-nav {
-  background: radial-gradient(circle, rgba(201, 158, 50, 0.16) 0%, rgba(30, 86, 56, 0.12) 60%, transparent 72%) !important;
+  background: radial-gradient(ellipse at 50% 110%, rgba(246, 231, 193, 0.35) 0 38%, rgba(201, 158, 50, 0.25) 38% 54%, transparent 54%), linear-gradient(120deg, #16442b, #235d3d) !important;
+  border: 1px solid rgba(201, 158, 50, 0.45);
 }
 .orbit-nav button {
   background: #fffdfb !important;
@@ -131,6 +132,20 @@ body::before {
   background: radial-gradient(circle, #fffdf9, #f7ebd2) !important;
   border: 2px solid var(--xmas-gold) !important;
   box-shadow: 0 0 0 12px rgba(201, 158, 50, 0.18) !important;
+  position: relative !important;
+}
+.orbit-brand::after {
+  content: '';
+  position: absolute;
+  top: -12px;
+  right: 12px;
+  width: 68px;
+  height: 54px;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 64'><path d='M14 44 C18 14, 48 6, 66 22 C54 24, 50 34, 54 44 Z' fill='%23b51f29' stroke='%23781218' stroke-width='2'/><rect x='10' y='40' width='48' height='12' rx='6' fill='%23ffffff' stroke='%23e6dfd5' stroke-width='1.5'/><circle cx='68' cy='24' r='7' fill='%23ffffff' stroke='%23e6dfd5' stroke-width='1.5'/></svg>") center/contain no-repeat;
+  transform: rotate(14deg);
+  pointer-events: none;
+  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.25));
+  z-index: 5;
 }
 
 /* Calendario del menú principal */
@@ -165,10 +180,29 @@ body::before {
   box-shadow: 0 5px 14px rgba(163, 28, 36, 0.4) !important;
 }
 
+/* Cuadro de acceso ("Ingresar de forma segura") con toque navideño */
+.modal .card,
+.modal-card {
+  background: linear-gradient(145deg, rgba(22, 58, 38, 0.96), rgba(92, 16, 22, 0.96)) !important;
+  border: 1.5px solid var(--xmas-gold) !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55) !important;
+  color: #fff8eb !important;
+}
+.modal .card h2,
+.modal .card h3,
+.modal-card h2,
+.modal-card h3 {
+  color: #f6e7c1 !important;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+.modal .card label,
+.modal-card label {
+  color: #f6e7c1 !important;
+}
+
 /* Demás apartados (Agenda, Pacientes, Pagos, Recordatorios, etc.) */
 .main:not(.dashboard-mode),
 .card,
-.modal-card,
 .agenda-wrap {
   background: rgba(255, 253, 249, 0.96) !important;
   border-color: rgba(201, 158, 50, 0.45) !important;

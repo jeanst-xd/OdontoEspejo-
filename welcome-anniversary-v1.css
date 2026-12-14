@@ -1,15 +1,15 @@
 
 /* Anniversary welcome: scoped to the access screen only. */
-.login-screen{position:fixed!important;inset:0;padding:0!important;min-height:100dvh;background:#242344!important;overflow:auto}
-.login-screen::before{background:url("fondo-navidad-v1.jpg") center/cover no-repeat!important}
+.login-screen{position:fixed!important;inset:0;padding:0!important;min-height:100dvh;height:100dvh;background:#1a0d0e!important;overflow:hidden!important}
+.login-screen::before{background:url("fondo-navidad-v1.jpg") center/cover no-repeat!important;image-rendering:high-quality}
 .login-screen .welcome-logo,.login-screen .welcome-heading{display:none!important}
 .login-screen .login-panel{position:relative;width:100%;max-width:none;padding:0!important;min-height:100dvh;display:block}
 .login-screen .welcome-profiles{position:absolute;right:4%;bottom:42px;width:47%;max-width:760px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.login-screen .welcome-profile{display:flex;align-items:center;text-align:center;min-height:0;padding:12px 9px 10px;border-radius:19px;background:linear-gradient(145deg,#302b53dd,#212542e8);border:1px solid #b0a2e64d;backdrop-filter:blur(12px);box-shadow:0 8px 25px #10132945}
-.login-screen .portrait{width:52px;height:52px;margin:0 0 7px;border:2px solid #78d6d5a6;border-radius:17px;flex-shrink:0}
-.login-screen .welcome-profile h2{font-size:clamp(10px,.9vw,14px);line-height:1.3;min-height:0;margin:0 0 3px}
-.login-screen .welcome-profile p{font-size:10px;line-height:1.3;margin:0 0 8px;color:#d2cce8}
-.login-screen .enter{min-height:27px;margin-top:auto;border-radius:9px;font-size:10px;background:linear-gradient(110deg,#b3ece8,#c5b5ee);border-color:#b9f6ed70;color:#272341}
+.login-screen .welcome-profile{display:flex;align-items:center;text-align:center;min-height:0;padding:12px 9px 10px;border-radius:19px;background:linear-gradient(145deg,rgba(120,18,24,0.88),rgba(22,58,38,0.92));border:1.5px solid rgba(201,158,50,0.75);backdrop-filter:blur(10px);box-shadow:0 8px 25px rgba(0,0,0,0.45)}
+.login-screen .portrait{width:52px;height:52px;margin:0 0 7px;border:2px solid #f6e7c1;border-radius:17px;flex-shrink:0}
+.login-screen .welcome-profile h2{font-size:clamp(10px,.9vw,14px);line-height:1.3;min-height:0;margin:0 0 3px;color:#ffffff!important;text-shadow:0 1px 4px rgba(0,0,0,0.5)}
+.login-screen .welcome-profile p{font-size:10px;line-height:1.3;margin:0 0 8px;color:#f6e7c1!important}
+.login-screen .enter{min-height:27px;margin-top:auto;border-radius:9px;font-size:10px;background:linear-gradient(110deg,#f6e7c1,#e4c167);border-color:#c99e32;color:#5a1216;font-weight:700}
 .login-screen .welcome-profile:hover,.login-screen .welcome-profile:focus-visible{border-color:#8ee9e2;box-shadow:0 8px 30px #55b7c035;transform:translateY(-3px)}
 .login-screen .welcome-profile:hover .enter{background:#d4f4ef;color:#272341}
 .login-screen .request{position:absolute;bottom:7px;right:calc(27.5% - 55px);margin:0;font-size:10px;padding:5px 12px;background:#22213d99;color:#ddd8ef}
