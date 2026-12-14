@@ -44,15 +44,19 @@ body::before {
   opacity: 0.92;
 }
 
-/* Guirnalda / fondo superior navideño en el menú principal (reemplaza el turquesa de orbit-centered-v3.css) */
+/* Guirnalda navideña con luces cálidas en la franja superior verde pino */
 .app .orbit-home::before {
-  background: linear-gradient(115deg, #16442b, #235d3d) !important;
-  border-bottom: 1.5px solid rgba(201, 158, 50, 0.5);
+  background:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 110' preserveAspectRatio='none'><path d='M0,0 Q150,55 300,14 T600,18 T900,14 T1200,0 L1200,0 L0,0 Z' fill='%23103320' opacity='0.75'/><path d='M0,8 Q150,64 300,20 T600,24 T900,20 T1200,8' fill='none' stroke='%232f6f4e' stroke-width='14' stroke-linecap='round'/><path d='M0,10 Q150,66 300,22 T600,26 T900,22 T1200,10' fill='none' stroke='%23c99e32' stroke-width='1.5' stroke-dasharray='4 10' opacity='0.8'/><circle cx='90' cy='34' r='4.5' fill='%23ffe28a'/><circle cx='210' cy='46' r='4.5' fill='%23ff5a5f'/><circle cx='330' cy='24' r='4.5' fill='%23ffe28a'/><circle cx='460' cy='36' r='4.5' fill='%23ffe28a'/><circle cx='590' cy='26' r='4.5' fill='%23ff5a5f'/><circle cx='720' cy='38' r='4.5' fill='%23ffe28a'/><circle cx='850' cy='24' r='4.5' fill='%23ff5a5f'/><circle cx='980' cy='40' r='4.5' fill='%23ffe28a'/><circle cx='1110' cy='28' r='4.5' fill='%23ffe28a'/></svg>") top center / 100% 95px no-repeat,
+    linear-gradient(115deg, #16442b, #235d3d) !important;
+  border-bottom: 1.5px solid rgba(201, 158, 50, 0.55);
 }
 
-/* Tarjeta central blanca nevada */
+/* Tarjeta central blanca nevada con copos dorados sutiles */
 .orbit-stage {
-  background: linear-gradient(135deg, #fffdfb, #fdf6eb) !important;
+  background:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'><g fill='none' stroke='%23c99e32' stroke-width='1.2' opacity='0.14'><path d='M40 25v30M25 40h30M30 30l20 20M50 30L30 50'/><path d='M175 155v24M163 167h24M167 159l16 16M183 159l-16 16'/></g></svg>") repeat,
+    linear-gradient(135deg, #fffdfb, #fdf6eb) !important;
   border: 1.5px solid rgba(201, 158, 50, 0.55) !important;
   box-shadow: 0 18px 45px rgba(20, 10, 10, 0.28) !important;
 }
