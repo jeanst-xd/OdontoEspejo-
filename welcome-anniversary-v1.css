@@ -1,7 +1,7 @@
 
 /* Anniversary welcome: scoped to the access screen only. */
 .login-screen{position:fixed!important;inset:0;padding:0!important;min-height:100dvh;height:100dvh;background:#1a0d0e!important;overflow:hidden!important}
-.login-screen::before{background:url("fondo-navidad-v1.jpg") center/cover no-repeat!important;image-rendering:high-quality}
+.login-screen::before{background:url("fondo-navidad-v2.jpg") center/cover no-repeat!important;image-rendering:high-quality}
 .login-screen .welcome-logo,.login-screen .welcome-heading{display:none!important}
 .login-screen .login-panel{position:relative;width:100%;max-width:none;padding:0!important;min-height:100dvh;display:block}
 .login-screen .welcome-profiles{position:absolute;right:4%;bottom:42px;width:47%;max-width:760px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
