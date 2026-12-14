@@ -277,7 +277,26 @@ button.primary:hover {
   background: linear-gradient(90deg, var(--xmas-green-dark), var(--xmas-green)) !important;
   color: #fff8eb !important;
 }
-.date-title strong,
-h1, h2, h3 {
-  color: var(--xmas-red-dark);
+/* Ajustes responsivos para celular y tablet */
+@media (max-width: 900px) {
+  .app .orbit-home {
+    height: auto !important;
+    padding: 330px 12px 18px !important;
+  }
+  .app .orbit-home .orbit-brand {
+    top: 160px !important;
+    left: 50% !important;
+    width: 125px !important;
+    height: 125px !important;
+  }
+  .app .orbit-home .orbit-stats div {
+    padding: 10px 36px 10px 12px !important;
+  }
+  .main:not(.dashboard-mode) {
+    padding: 12px !important;
+    overflow-x: hidden;
+  }
+  .agenda-wrap {
+    overflow-x: auto;
+  }
 }
