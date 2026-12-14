@@ -44,19 +44,9 @@ body::before {
   opacity: 0.92;
 }
 
-/* Guirnalda navideña con luces cálidas en la franja superior verde pino */
+/* Guirnalda navideña real generada con Nano Banana en la franja superior verde pino */
 .app .orbit-home::before {
-  background:
-    radial-gradient(circle at 8% 28px, #ffe28a 0 4px, transparent 5px),
-    radial-gradient(circle at 18% 42px, #ff5a5f 0 4px, transparent 5px),
-    radial-gradient(circle at 28% 22px, #ffe28a 0 4px, transparent 5px),
-    radial-gradient(circle at 38% 36px, #ffe28a 0 4px, transparent 5px),
-    radial-gradient(circle at 50% 24px, #ff5a5f 0 4px, transparent 5px),
-    radial-gradient(circle at 62% 36px, #ffe28a 0 4px, transparent 5px),
-    radial-gradient(circle at 72% 22px, #ff5a5f 0 4px, transparent 5px),
-    radial-gradient(circle at 82% 40px, #ffe28a 0 4px, transparent 5px),
-    radial-gradient(circle at 92% 26px, #ffe28a 0 4px, transparent 5px),
-    linear-gradient(115deg, #16442b, #235d3d) !important;
+  background: url("guirnalda-navidad-v1.jpg") top center / cover no-repeat !important;
   border-bottom: 1.5px solid rgba(201, 158, 50, 0.55);
 }
 
